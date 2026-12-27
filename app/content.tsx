@@ -102,13 +102,13 @@ function Cards({ home = false }: { home?: boolean }) {
         </div>
       )}
       <div className={"grid " + (home ? "four" : "")}>
-        {services.slice(0, home ? 4 : 6).map((s) => (
+        {services.slice(0, home ? 4 : 7).map((s) => (
           <a key={s[0]} href={url(s)} data-in>
             <div className="media">
               <img loading="lazy" src={"/img/" + s[1] + ".webp"} alt="" />
               <span><I n={s[1]} z={26} /></span>
             </div>
-            <h3>{s[0]} painting</h3>
+            <h3>{s[0] === "Epoxy Flooring" ? s[0] : s[0] + " painting"}</h3>
             <p>{s[2]}</p>
             <span className="link">Explore service</span>
           </a>

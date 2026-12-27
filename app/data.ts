@@ -53,6 +53,17 @@ export const services = [
     "The site location, drawings, relevant specifications, project contact and indicative programme.",
   ],
   [
+    "Epoxy Flooring",
+    "detail",
+    "Durable epoxy floor coatings for garages, workshops, warehouses and commercial spaces.",
+    "A high-quality epoxy floor stands up to heavy traffic, spills and wear. We work with residential garages, industrial workshops and commercial floors that need a resilient, long-lasting finish.",
+    "Garages and workshops",
+    "Whether it's a home garage or a professional workshop, we prepare the concrete surface and apply epoxy coatings designed for durability and easy maintenance.",
+    "Commercial and industrial floors",
+    "High-traffic areas need robust flooring solutions. We assess the substrate, existing condition and use requirements to recommend the right epoxy system.",
+    "Your floor area, current surface condition, usage type (residential/commercial/industrial) and any specific durability requirements.",
+  ],
+  [
     "Interior",
     "lounge",
     "Walls, ceilings, doors and detailed trim, room by room.",
@@ -76,7 +87,7 @@ export const services = [
   ],
 ];
 export const url = (s: string[]) =>
-  "/services/" + s[0].toLowerCase() + "-painting/";
+  "/services/" + s[0].toLowerCase().replace(/\s+/g, "-") + "-painting/";
 export const ideas = [
   [
     "Sunlit weatherboards",
@@ -126,11 +137,19 @@ export const ideas = [
     "#bf4a26",
     "A single strong colour emphasises the steelwork against trees, concrete and sky.",
   ],
+  [
+    "Durable garage floor",
+    "Epoxy Flooring",
+    "detail",
+    "Steel grey",
+    "#6b7280",
+    "A seamless epoxy coating transforms a concrete garage floor into a durable, easy-to-clean surface that resists stains and wear.",
+  ],
 ];
 export const faq = [
   [
     "Which areas do you cover?",
-    "We’re based in Moncrieff and take enquiries across Canberra and surrounds. Send your suburb so we can confirm availability.",
+    "We’re based in Moncrieff and take enquiries across the ACT and surrounding regions. Send your location so we can confirm availability.",
   ],
   [
     "What affects the cost of painting?",
