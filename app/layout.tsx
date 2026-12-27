@@ -27,7 +27,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       postalCode: "2914",
       addressCountry: "AU",
     },
-    areaServed: "Canberra and surrounds",
+    areaServed: "Canberra and beyond",
   };
   return (
     <html lang="en-AU">

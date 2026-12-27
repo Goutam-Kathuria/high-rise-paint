@@ -52,7 +52,7 @@ export const reasons = [
 export const about = {
   title: "The people behind the paint",
   intro:
-    "We’re High Rise Painting Group, a painting team based in Moncrieff. We work across Canberra, from family homes and local shops to industrial buildings and civil projects.",
+    "We’re High Rise Painting Group, a painting team based in Moncrieff. We work across Canberra and beyond, from family homes and businesses to industrial buildings and civil projects.",
   story: [
     "When we visit a home, we like to know where the afternoon sun falls, which hallway gets the most traffic and what you already love about the space. Those details help us recommend colours and finishes that fit the way you live.",
     "On a commercial site, the conversation starts with access. A café may need its counter back before the morning rush. An office may need a quiet meeting room available throughout the week. We work through the timing with you before deciding where to start.",

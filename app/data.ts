@@ -172,7 +172,7 @@ export const pages = [
   [
     "/",
     "Canberra Painters",
-    "Residential, commercial, industrial and civil painting across Canberra and surrounds. Explore colour ideas and request a quote from High Rise Painting Group.",
+    "Residential, commercial, industrial and civil painting across Canberra and beyond. Explore colour ideas and request a quote from High Rise Painting Group.",
   ],
   [
     "/services/",
@@ -195,12 +195,12 @@ export const pages = [
   [
     "/about/",
     "About High Rise Painting Group",
-    "Based in Moncrieff, we paint homes, commercial spaces, industrial facilities and civil structures across Canberra and surrounds.",
+    "Based in Moncrieff, we paint homes, commercial spaces, industrial facilities and civil structures across Canberra and beyond.",
   ],
   [
     "/areas/",
-    "Canberra and surrounds",
-    "Our base is in Moncrieff in northern Canberra. We take painting enquiries across the ACT and nearby areas.",
+    "Canberra and beyond",
+    "Our base is in Moncrieff, Canberra. We take painting enquiries across Canberra and throughout the wider region.",
   ],
   [
     "/contact/",

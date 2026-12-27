@@ -44,7 +44,7 @@ function CTA({ kind }: { kind?: string }) {
       <div className="wrap" data-in>
         <div>
           <h2>What needs painting?</h2>
-          <p>Tell us about your space, your suburb and your plans.</p>
+          <p>Tell us about your space, your location and your plans.</p>
         </div>
         <div className="actions">
           <a
@@ -177,14 +177,14 @@ function Local() {
         </div>
         <div data-in>
           <div className="eye">Based in Moncrieff, ACT</div>
-          <h2>Painting across Canberra</h2>
+          <h2>Canberra-based painting services</h2>
           <p>
             High Rise Painting Group works on homes, shopfronts, workplaces and
             larger sites. We start with the surface in front of us, from a
             scuffed hallway to exposed steel.
           </p>
           <p>
-            Planning a project near Canberra? Send us your suburb and a few
+            Planning a project? Send us your location and a few
             details so we can discuss access and timing.
           </p>
           <div className="actions">
@@ -360,8 +360,8 @@ export function Content({ u }: { u: string }) {
             <div>
               <h3>Is your project within reach?</h3>
               <p>
-                Send your suburb and postcode, the type of property and whether
-                you need interior or exterior work. For a site outside Canberra,
+                Send your location and postcode, the type of property and whether
+                you need interior or exterior work. For sites beyond our regular service area,
                 include the nearest town so we can check travel and
                 availability.
               </p>

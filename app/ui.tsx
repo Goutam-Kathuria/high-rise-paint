@@ -355,12 +355,11 @@ export function Hero() {
         <div className="intro">
           <div className="eye">
             <I n="pin" z={18} />
-            Canberra &amp; surrounds
+            Based in Canberra
           </div>
           <h1>
-            <span>Canberra's</span>{" "}
+            <span>Canberra</span>{" "}
             <span>
-              local{" "}
               <em>
                 painters
                 <svg
